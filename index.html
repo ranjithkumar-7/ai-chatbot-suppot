@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ranjith Electronics | Premium Electrical Solutions</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Main Landing Page -->
+    <header class="main-header">
+        <div class="container navbar">
+            <div class="logo">
+                <i class="fa-solid fa-bolt" style="color: #007bff; margin-right: 8px;"></i>Ranjith Electronics
+            </div>
+            <nav class="nav-links">
+                <a href="#">Home</a>
+                <a href="#products">Products</a>
+                <a href="#">Services</a>
+                <a href="#">About</a>
+                <a href="#">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container hero-content">
+            <h1>Premium Electrical Solutions</h1>
+            <p>Powering the future with reliable, efficient, and sustainable electrical solutions for residential,
+                commercial, and industrial needs.</p>
+            <div class="hero-buttons">
+                <button class="btn btn-primary" style="background-color: white; color: #0056b3;">Get Quote</button>
+                <button class="btn btn-outline">View Products</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="products" class="products-section">
+        <div class="container">
+            <h2 class="section-title">Our Products</h2>
+            <div class="product-grid">
+                <!-- Product 1 -->
+                <div class="product-card">
+                    <div class="product-img-placeholder">
+                        <i class="fa-solid fa-laptop fa-3x"></i>
+                    </div>
+                    <h3>Laptops & Computers</h3>
+                    <p>High-performance systems for work and gaming.</p>
+                </div>
+                <!-- Product 2 -->
+                <div class="product-card">
+                    <div class="product-img-placeholder">
+                        <i class="fa-solid fa-tv fa-3x"></i>
+                    </div>
+                    <h3>Smart TVs</h3>
+                    <p>Crystal clear 4K and 8K displays for your home theater.</p>
+                </div>
+                <!-- Product 3 -->
+                <div class="product-card">
+                    <div class="product-img-placeholder">
+                        <i class="fa-solid fa-mobile-screen-button fa-3x"></i>
+                    </div>
+                    <h3>Smartphones</h3>
+                    <p>The latest devices to keep you connected on the go.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <div class="container about-content">
+            <h2 class="section-title">About Ranjith Electronics</h2>
+            <div class="about-grid">
+                <div class="about-text">
+                    <p>Founded with a passion for innovation and quality, <strong>Ranjith Electronics</strong> has been
+                        at the forefront of providing top-tier electrical and electronic solutions. Our journey began
+                        with a simple mission: to make premium technology accessible to everyone while delivering
+                        unparalleled customer service.</p>
+                    <p>Today, we offer a comprehensive range of products—from the latest smart home devices and
+                        high-performance laptops to reliable industrial electrical components. We are committed to
+                        continuous improvement, sustainability, and ensuring that every customer finds exactly what they
+                        need to power their world.</p>
+                </div>
+                <!-- Placeholder for an about image or badge -->
+                <div class="about-image">
+                    <div class="about-badge">
+                        <i class="fa-solid fa-award fa-4x"></i>
+                        <h3 style="margin-top:20px;">Premium Quality Guarantee</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Footer Section -->
+    <footer id="contact" class="contact-section">
+        <div class="container footer-content">
+            <div class="footer-info">
+                <h3>Contact Us</h3>
+                <p>Have questions? We are always ready to assist you. Reach out through any of our channels.</p>
+                <div class="contact-details">
+                    <p><i class="fa-solid fa-envelope"></i> ranjithrk2006@gmail.com</p>
+                    <p><i class="fa-solid fa-phone"></i> +91 98765 43210</p>
+                    <p><i class="fa-solid fa-location-dot"></i> Chennai, Tamil Nadu, India</p>
+                </div>
+            </div>
+            <div class="footer-social">
+                <h3>Connect With Us</h3>
+                <div class="social-links-box">
+                    <a href="mailto:ranjithrk2006@gmail.com" class="social-icon" title="Gmail"><i
+                            class="fa-brands fa-google"></i></a>
+                    <a href="https://www.instagram.com/ranxzthhh?igsh=MTFyd2s2NTA2bXJl" target="_blank"
+                        class="social-icon" title="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="https://github.com/ranjithkumar-7" target="_blank" class="social-icon" title="GitHub"><i
+                            class="fa-brands fa-github"></i></a>
+                    <a href="https://www.linkedin.com/in/ranjithkumar-c2?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"
+                        target="_blank" class="social-icon" title="LinkedIn"><i
+                            class="fa-brands fa-linkedin-in"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Ranjith Electronics. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Modals (Settings & Complaint) placed globally so they can overlay over everything -->
+    <div id="settings-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn" id="close-settings">&times;</span>
+            <h2>Configure AI</h2>
+            <p>Select your AI provider and enter your API Key to enable the assistant.</p>
+            <div class="input-group">
+                <label for="api-provider">AI Provider</label>
+                <select id="api-provider"
+                    style="width: 100%; padding: 10px; border-radius: 5px; border: 1px solid var(--border-color); background: var(--bg-color); color: var(--text-color); font-size: 1rem;">
+                    <option value="gemini">Google Gemini 1.5</option>
+                    <option value="meta">Meta Llama 3 (via Groq)</option>
+                </select>
+            </div>
+            <div class="input-group" style="margin-top: 15px;">
+                <label for="api-key" id="api-key-label">Gemini API Key</label>
+                <input type="password" id="api-key" placeholder="Enter your key here...">
+                <p class="hint" id="api-hint">Hint: You can get a free API key from <a
+                        href="https://aistudio.google.com/app/apikey" target="_blank">Google AI Studio</a>.</p>
+            </div>
+            <button id="save-settings-btn" class="submit-btn" style="margin-top:20px;">Save & Start</button>
+        </div>
+    </div>
+
+    <div id="complaint-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn" id="close-complaint">&times;</span>
+            <h2>File a Complaint</h2>
+            <p>We are sorry for the inconvenience. Please give us details.</p>
+            <div class="input-group">
+                <label for="complaint-name">Name</label>
+                <input type="text" id="complaint-name" placeholder="John Doe">
+            </div>
+            <div class="input-group">
+                <label for="complaint-email">Email</label>
+                <input type="email" id="complaint-email" placeholder="john@example.com">
+            </div>
+            <div class="input-group">
+                <label for="complaint-product">Product</label>
+                <input type="text" id="complaint-product" placeholder="e.g., iPhone 13 Pro">
+            </div>
+            <div class="input-group">
+                <label for="complaint-issue">Issue Description</label>
+                <textarea id="complaint-issue" rows="3" placeholder="Describe your issue..."></textarea>
+            </div>
+            <button id="submit-complaint-btn" class="submit-btn">Submit Complaint</button>
+        </div>
+    </div>
+
+
+    <!-- Floating Chat Widget elements -->
+    <!-- The circular FAB -->
+    <button id="chat-fab" class="chat-fab">
+        <i class="fa-solid fa-comments"></i>
+    </button>
+
+    <!-- The actual chat window, hidden initially -->
+    <div id="chat-widget" class="chat-widget hidden">
+        <div class="chat-container">
+            <header class="chat-header">
+                <div class="header-info">
+                    <div class="avatar">
+                        <i class="fa-solid fa-robot"></i>
+                    </div>
+                    <div>
+                        <h1>Ranjith Electronics Assistant</h1>
+                        <p class="status">Online</p>
+                    </div>
+                </div>
+                <div class="header-actions">
+                    <button id="open-settings" class="icon-btn tooltip" title="Settings"><i
+                            class="fa-solid fa-gear"></i></button>
+                    <!-- Close Chat Button -->
+                    <button id="close-chat" class="icon-btn"><i class="fa-solid fa-times"></i></button>
+                </div>
+            </header>
+
+            <!-- Added an action bar just below header for special features -->
+            <div class="chat-action-bar">
+                <button id="btn-return" class="action-bar-btn"
+                    onclick="window.location.href='mailto:ranjithrk2006@gmail.com?subject=Product Return Request'">
+                    <i class="fa-solid fa-box-open"></i> Return Item
+                </button>
+                <button id="btn-complaint" class="action-bar-btn">
+                    <i class="fa-solid fa-clipboard-question"></i> File Complaint
+                </button>
+            </div>
+
+            <div class="chat-messages" id="chat-messages">
+                <!-- Welcome Message -->
+                <div class="message bot-message">
+                    <div class="message-content">
+                        Hello! I'm your Ranjith Electronics assistant. How can I help you today?
+                    </div>
+                </div>
+            </div>
+
+            <div class="chat-input-container">
+                <input type="file" id="image-upload" accept="image/*" style="display: none;">
+                <button id="attach-btn" class="icon-btn attach-icon" title="Attach Image"><i
+                        class="fa-solid fa-paperclip"></i></button>
+
+                <div id="image-preview" class="image-preview-container" style="display: none;">
+                    <img id="preview-img" src="" alt="Preview">
+                    <span id="remove-img">&times;</span>
+                </div>
+
+                <input type="text" id="user-input" placeholder="Type your message..." autocomplete="off">
+                <button id="send-btn" class="send-btn"><i class="fa-solid fa-paper-plane"></i></button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Script loaded at the end -->
+    <script src="script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+</body>
+
+</html>
